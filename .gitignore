@@ -1,0 +1,5 @@
+data/raw/.DS_Store
+**/.DS_Store
+.venv/
+data/raw/
+__pycache__/

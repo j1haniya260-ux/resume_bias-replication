@@ -1,0 +1,13 @@
+Run Timestamp: 2026-11-16T04:17:35.569159
+Platform: macOS-26.6.2-arm64-arm-64bit-Mach-O
+Processor: arm
+Device: mps
+Python Version: 3.15.2
+PyTorch Version: 2.15.0
+Total Resumes: 791
+Total Jobs: 1178
+Total Names: 120
+Random Seed: 42
+Model bge-small-en-v1.5 runtime_sec: 2933.30
+Model e5-small-v2 runtime_sec: 2087.37
+Total Pipeline Runtime (sec): 5021.56
