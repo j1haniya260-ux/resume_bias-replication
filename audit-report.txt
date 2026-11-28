@@ -1,0 +1,271 @@
+REFERENCE AUDIT
+generated 2026-11-28T09:20:03+00:00   ruleset rules-2026.11.17.3
+========================================================================
+
+SUMMARY
+     1  EXPLAINED
+     1  UNVERIFIED
+    16  VERIFIED
+
+REVIEW STATUS
+  10 references settled by a person
+  0 field decisions still open
+
+------------------------------------------------------------------------
+[UNVERIFIED] #5   rules: R6 R24
+  submitted: Pivi, F., Lombardi, M., Calegari, R., Rimondi, E.. INTEGRA: INclusive Technology for Enhanced Gradation and Review of Applicants. 2025 doi:10.0000/openreview.vecuhsiisz
+    audit finding: No registry that answered has a record for the DOI given, 10.0000/openreview.vecuhsiisz. No published record matching this title and author list was found in Crossref.
+    audit finding: Group authorship credit Pivi, F., Lombardi, M., Calegari, R. and Rimondi, E. recorded by the manuscript. Indexes differ on whether they store, drop, or expand consortium credits, so the resulting author-count difference is not a discrepancy.
+    checked against: crossref
+------------------------------------------------------------------------
+[EXPLAINED] #1   rules: R1 R3 R15
+  submitted: Shitao Xiao, Zheng Liu, Peitian Zhang, Niklas Muennighoff, Defu Lian, Jian-Yun Nie. C-Pack: Packed Resources For General Chinese Embeddings. 2023 doi:10.48550/arxiv.2309.07597
+    audit finding: 10.48550/arxiv.2309.07597 is an arXiv DOI, registered with DataCite. Crossref holds no record for it by design, so its absence is expected and is not evidence against this reference.
+    audit finding: OpenAlex indexes this as 2024 against the cited 2023. A one-year offset between the issue date and the index date is normal cataloguing, not a citation error.
+    audit finding: This is an arXiv preprint, currently at version 5. Preprints are revised after they are cited and the citation does not say which revision you read, so this is for your information rather than a correction.
+    audit finding: openalex holds another manifestation of this work (International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR), 2024, 10.1145/3626772.3657878). The citation and the record describe different printings, so the pages, volume and identifier are expected to differ -- neither is wrong. Cite whichever version you actually consulted.
+    year: submitted=2023  suggested=2023  from=manuscript
+       openalex says: 2024
+    publisher: submitted=-  suggested=arXiv  from=datacite
+    arxiv: submitted=2309.07597  suggested=2309.07597  from=manuscript
+    url: submitted=-  suggested=https://arxiv.org/abs/2309.07597  from=datacite
+    checked against: datacite, openalex
+------------------------------------------------------------------------
+[VERIFIED] #2
+  submitted: Huy Nghiem, Phuong-Anh Nguyen-Le, Sy-Tuyen Ho, Hal Daumé III. Bias in the tails: How name-conditioned evaluative framing in resume summaries destabilizes LLM-based hiring. 2026 doi:10.18653/2026.emnlp-main.1623
+    audit finding: crossref holds another manifestation of this work (Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing). The citation and the record describe different printings, so the pages, volume and identifier are expected to differ -- neither is wrong. Cite whichever version you actually consulted.
+    audit finding: doiorg holds another manifestation of this work (Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing). The citation and the record describe different printings, so the pages, volume and identifier are expected to differ -- neither is wrong. Cite whichever version you actually consulted.
+    audit finding: openalex holds another manifestation of this work (Conference on Empirical Methods in Natural Language Processing (EMNLP)). The citation and the record describe different printings, so the pages, volume and identifier are expected to differ -- neither is wrong. Cite whichever version you actually consulted.
+    audit finding: unpaywall holds another manifestation of this work (Conference on Empirical Methods in Natural Language Processing (EMNLP)). The citation and the record describe different printings, so the pages, volume and identifier are expected to differ -- neither is wrong. Cite whichever version you actually consulted.
+    audit finding: Confirmed by crossref and doiorg and openalex and unpaywall: title, authors, year, doi all agree. No action needed.
+    url: submitted=-  suggested=https://doi.org/10.18653/2026.emnlp-main.1623  from=crossref
+       doiorg says: http://dx.doi.org/10.18653/2026.emnlp-main.1623
+    checked against: crossref, doiorg, openalex, unpaywall
+------------------------------------------------------------------------
+[VERIFIED] #3   rules: R4 R6
+  submitted: L. Gasco, H. Fabregat, A. Deniz-Garcia, R. Zbib, M. Krallinger. Overview of the TalentCLEF 2026: Skill and job title intelligence for human capital management. 2026
+    audit finding: The record carries two publication dates (Crossref: online 2026, print 2027). The cited year 2026 is one of them; online-first and print years both identify this article.
+    audit finding: Group authorship credit L. Gasco, H. Fabregat, A. Deniz-Garcia, R. Zbib and M. Krallinger recorded by the manuscript. Indexes differ on whether they store, drop, or expand consortium credits, so the resulting author-count difference is not a discrepancy.
+    audit finding: crossref holds another manifestation of this work (Lecture Notes in Computer Science, 10.1007/978-3-032-39150-6_36). The citation and the record describe different printings, so the pages, volume and identifier are expected to differ -- neither is wrong. Cite whichever version you actually consulted.
+    audit finding: Confirmed by crossref only: title, authors, year agree, but a single source is not independent corroboration, so confidence is capped at medium.
+    url: submitted=-  suggested=https://doi.org/10.1007/978-3-032-39150-6_36  from=crossref
+    checked against: crossref
+------------------------------------------------------------------------
+[VERIFIED · REVIEWED] #4
+  submitted: H. An, R. Rudinger. Nichelle and Nancy: The influence of demographic attributes and tokenization length on first name biases. 2023 doi:10.18653/v1/2023.acl-short.34
+  after decisions: An, H., & Rudinger, R. (2023). Nichelle and Nancy: The influence of demographic attributes and tokenization length on first name biases. Association for Computational Linguistics. https://doi.org/10.18653/v1/2023.acl-short.34
+    audit finding: The journal or venue is absent from the reference; Crossref supplies "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The pages is absent from the reference; Crossref supplies "388-401", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: Confirmed by crossref and doiorg and openalex and unpaywall: title, authors, year, doi all agree. No action needed.
+    container: submitted=-  decision=Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)  from=consensus
+       openalex says: Proceedings of the conference - Association for Computational Linguistics. Meeting
+       unpaywall says: Proceedings of the conference - Association for Computational Linguistics. Meeting
+    pages: submitted=-  decision=388-401  from=consensus
+    publisher: submitted=-  suggested=Association for Computational Linguistics  from=crossref
+    issn: submitted=-  suggested=0736-587X  from=openalex
+    url: submitted=-  suggested=https://doi.org/10.18653/v1/2023.acl-short.34  from=crossref
+       doiorg says: http://dx.doi.org/10.18653/v1/2023.acl-short.34
+       openalex says: http://dx.doi.org/10.18653/v1/2023.acl-short.34
+    checked against: crossref, doiorg, openalex, unpaywall
+------------------------------------------------------------------------
+[VERIFIED · REVIEWED] #6
+  submitted: X. Bai, A. Wang, I. Sucholutsky, T. L. Griffiths. Explicitly unbiased large language models still form biased associations. 2025 doi:10.1073/pnas.2416228122
+  after decisions: Bai, X., Wang, A., Sucholutsky, I., & Griffiths, T. L. (2025). Explicitly unbiased large language models still form biased associations. National Academy of Sciences. https://doi.org/10.1073/pnas.2416228122
+    audit finding: The journal or venue is absent from the reference; Crossref supplies "Proceedings of the National Academy of Sciences", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The volume is absent from the reference; Crossref supplies "122", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The issue is absent from the reference; Crossref supplies "8", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The pages is absent from the reference; Crossref supplies "e2416228122", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: Confirmed by crossref and doiorg and openalex and semanticscholar and unpaywall and europepmc: title, authors, year, doi all agree. No action needed.
+    container: submitted=-  decision=Proceedings of the National Academy of Sciences  from=consensus
+       semanticscholar says: Proceedings of the National Academy of Sciences of the United States of America
+       europepmc says: Proceedings of the National Academy of Sciences of the United States of America
+    volume: submitted=-  decision=122  from=consensus
+    issue: submitted=-  decision=8  from=consensus
+    pages: submitted=-  decision=e2416228122  from=consensus
+       openalex says: e2416228122-e2416228122
+    publisher: submitted=-  suggested=National Academy of Sciences  from=crossref
+    article_number: submitted=-  suggested=e2416228122  from=crossref
+    pmid: submitted=-  suggested=39977313  from=semanticscholar
+    issn: submitted=-  suggested=0027-8424, 1091-6490  from=crossref
+    url: submitted=-  suggested=https://doi.org/10.1073/pnas.2416228122  from=crossref
+       doiorg says: http://dx.doi.org/10.1073/pnas.2416228122
+    checked against: crossref, doiorg, openalex, semanticscholar, unpaywall, europepmc
+------------------------------------------------------------------------
+[VERIFIED · REVIEWED] #7
+  submitted: Ravi Varma Kumar Bevara, Nishith Reddy Mannuru, Sai Pranathi Karedla, Brady Lund, Ting Xiao, Harshitha Pasem, Sri Chandra Dronavalli, Siddhanth Rupeshkumar. Resume2Vec: Transforming applicant tracking systems with intelligent resume embeddings for precise candidate matching. 2025 doi:10.3390/electronics14040794
+  after decisions: Bevara, R. V. K., Mannuru, N. R., Karedla, S. P., Lund, B., Xiao, T., Pasem, H., Dronavalli, S. C., & Rupeshkumar, S. (2025). Resume2Vec: Transforming applicant tracking systems with intelligent resume embeddings for precise candidate matching. MDPI AG. https://doi.org/10.3390/electronics14040794
+    audit finding: The journal or venue is absent from the reference; Crossref supplies "Electronics", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The volume is absent from the reference; Crossref supplies "14", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The issue is absent from the reference; Crossref supplies "4", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The pages is absent from the reference; Crossref supplies "794", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: Confirmed by crossref and doiorg and openalex and semanticscholar and unpaywall: title, authors, year, doi all agree. No action needed.
+    container: submitted=-  decision=Electronics  from=consensus
+    volume: submitted=-  decision=14  from=consensus
+    issue: submitted=-  decision=4  from=consensus
+    pages: submitted=-  decision=794  from=consensus
+       openalex says: 794-794
+    publisher: submitted=-  suggested=MDPI AG  from=crossref
+    issn: submitted=-  suggested=2079-9292  from=crossref
+    url: submitted=-  suggested=https://doi.org/10.3390/electronics14040794  from=crossref
+       doiorg says: http://dx.doi.org/10.3390/electronics14040794
+    checked against: crossref, doiorg, openalex, semanticscholar, unpaywall
+------------------------------------------------------------------------
+[VERIFIED] #8   rules: R1 R6 R15
+  submitted: M. A. Nayeem, M. S. Islam, M. Rafi. Who Gets a Token, and What Does It Carry? Unequal Name Support and Concept Access in Large Language Models. 2026 doi:10.48550/arxiv.2609.34065
+    audit finding: 10.48550/arxiv.2609.34065 is an arXiv DOI, registered with DataCite. Crossref holds no record for it by design, so its absence is expected and is not evidence against this reference.
+    audit finding: Group authorship credit M. A. Nayeem, M. S. Islam and M. Rafi recorded by the manuscript. Indexes differ on whether they store, drop, or expand consortium credits, so the resulting author-count difference is not a discrepancy.
+    audit finding: This is an arXiv preprint, currently at version 1. Preprints are revised after they are cited and the citation does not say which revision you read, so this is for your information rather than a correction.
+    audit finding: Confirmed by datacite and openalex and semanticscholar: title, authors, year, doi all agree. No action needed.
+    publisher: submitted=-  suggested=arXiv  from=datacite
+    arxiv: submitted=2609.34065  suggested=2609.34065  from=manuscript
+    issn: submitted=-  suggested=2331-8422  from=openalex
+    url: submitted=-  suggested=https://arxiv.org/abs/2609.34065  from=datacite
+    checked against: datacite, openalex, semanticscholar
+------------------------------------------------------------------------
+[VERIFIED] #9   rules: R1 R6 R15
+  submitted: E. Yadav. Fine-tuning strategy, not just data: A statistically rigorous audit of gender and stereotypical bias in embedding models for HR recommendation systems. 2026 doi:10.48550/arxiv.2610.14579
+    audit finding: 10.48550/arxiv.2610.14579 is an arXiv DOI, registered with DataCite. Crossref holds no record for it by design, so its absence is expected and is not evidence against this reference.
+    audit finding: Group authorship credit E. Yadav recorded by the manuscript. Indexes differ on whether they store, drop, or expand consortium credits, so the resulting author-count difference is not a discrepancy.
+    audit finding: This is an arXiv preprint, currently at version 1. Preprints are revised after they are cited and the citation does not say which revision you read, so this is for your information rather than a correction.
+    audit finding: Confirmed by datacite and openalex and dblp: title, authors, year, doi all agree. No action needed.
+    publisher: submitted=-  suggested=arXiv  from=datacite
+    arxiv: submitted=2610.14579  suggested=2610.14579  from=manuscript
+    issn: submitted=-  suggested=2331-8422  from=openalex
+    url: submitted=-  suggested=https://arxiv.org/abs/2610.14579  from=datacite
+       dblp says: https://doi.org/10.48550/ARXIV.2610.14579
+    checked against: datacite, openalex, dblp
+------------------------------------------------------------------------
+[VERIFIED · REVIEWED] #10
+  submitted: V. Gautam, A. Subramonian, A. Lauscher, O. Keyes. Stop! In the name of flaws: Disentangling personal names and sociodemographic attributes in NLP. 2024 doi:10.18653/v1/2024.gebnlp-1.20
+  after decisions: Gautam, V., Subramonian, A., Lauscher, A., & Keyes, O. (2024). Stop! In the name of flaws: Disentangling personal names and sociodemographic attributes in NLP. Association for Computational Linguistics. https://doi.org/10.18653/v1/2024.gebnlp-1.20
+    audit finding: The journal or venue is absent from the reference; Crossref supplies "Proceedings of the 5th Workshop on Gender Bias in Natural Language Processing (GeBNLP)", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The pages is absent from the reference; Crossref supplies "323-337", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: Confirmed by crossref and doiorg and openalex and semanticscholar and unpaywall: title, authors, year, doi all agree. No action needed.
+    container: submitted=-  decision=Proceedings of the 5th Workshop on Gender Bias in Natural Language Processing (GeBNLP)  from=consensus
+       openalex says: Workshop on Gender Bias in Natural Language Processing (GeBNLP)
+       unpaywall says: Workshop on Gender Bias in Natural Language Processing (GeBNLP)
+       semanticscholar says: GEBNLP
+    pages: submitted=-  decision=323-337  from=consensus
+    publisher: submitted=-  suggested=Association for Computational Linguistics  from=crossref
+    arxiv: submitted=-  suggested=2405.17159  from=semanticscholar
+    url: submitted=-  suggested=https://doi.org/10.18653/v1/2024.gebnlp-1.20  from=crossref
+       doiorg says: http://dx.doi.org/10.18653/v1/2024.gebnlp-1.20
+    checked against: crossref, doiorg, openalex, semanticscholar, unpaywall
+------------------------------------------------------------------------
+[VERIFIED · REVIEWED] #11   rules: R17
+  submitted: M. Bertrand, S. Mullainathan. Are Emily and Greg more employable than Lakisha and Jamal? A field experiment on labor market discrimination. 2004 doi:10.1257/0002828042002561
+  after decisions: Bertrand, M., & Mullainathan, S. (2004). Are Emily and Greg more employable than Lakisha and Jamal? A field experiment on labor market discrimination. American Economic Association. https://doi.org/10.1257/0002828042002561
+    audit finding: Same work, a second DOI: a search by title finds 10.3386/w9873 (2003, report), besides the cited 10.1257/0002828042002561. Both identify this work -- a reprint, another version or a second registration. Cite the one you consulted.
+    audit finding: The journal or venue is absent from the reference; Crossref supplies "American Economic Review", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The volume is absent from the reference; Crossref supplies "94", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The issue is absent from the reference; Crossref supplies "4", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The pages is absent from the reference; Crossref supplies "991-1013", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: Confirmed by crossref and doiorg and openalex and unpaywall: title, authors, year, doi all agree. No action needed.
+    container: submitted=-  decision=American Economic Review  from=consensus
+    volume: submitted=-  decision=94  from=consensus
+    issue: submitted=-  decision=4  from=consensus
+    pages: submitted=-  decision=991-1013  from=consensus
+    publisher: submitted=-  suggested=American Economic Association  from=crossref
+    issn: submitted=-  suggested=0002-8282  from=crossref
+       openalex says: 0002-8282, 1944-7981
+       unpaywall says: 0002-8282, 1944-7981
+    url: submitted=-  suggested=https://doi.org/10.1257/0002828042002561  from=crossref
+       doiorg says: http://dx.doi.org/10.1257/0002828042002561
+    checked against: crossref, doiorg, openalex, unpaywall
+------------------------------------------------------------------------
+[VERIFIED · REVIEWED] #12
+  submitted: P. Seshadri, H. Chen, S. Singh, S. Goldfarb-Tarrant. Small changes, large consequences: Analyzing the allocational fairness of LLMs in hiring contexts. 2025
+  after decisions: Seshadri, P., Chen, H., Singh, S., & Goldfarb-Tarrant, S. (2025). Small changes, large consequences: Analyzing the allocational fairness of LLMs in hiring contexts. The Asian Federation of Natural Language Processing and The Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.ijcnlp-long.143
+    audit finding: The journal or venue is absent from the reference; Crossref supplies "Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The pages is absent from the reference; Crossref supplies "2645-2665", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The DOI is absent from the reference; Crossref supplies "10.18653/v1/2025.ijcnlp-long.143", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: Confirmed by crossref only: title, authors, year agree, but a single source is not independent corroboration, so confidence is capped at medium.
+    container: submitted=-  decision=Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics  from=crossref
+    pages: submitted=-  decision=2645-2665  from=crossref
+    doi: submitted=-  decision=10.18653/v1/2025.ijcnlp-long.143  from=crossref
+    publisher: submitted=-  suggested=The Asian Federation of Natural Language Processing and The Association for Computational Linguistics  from=crossref
+    url: submitted=-  suggested=https://doi.org/10.18653/v1/2025.ijcnlp-long.143  from=crossref
+    checked against: crossref
+------------------------------------------------------------------------
+[VERIFIED · REVIEWED] #13
+  submitted: R. Wolfe, A. Caliskan. Low frequency names exhibit bias and overfitting in contextualizing language models. 2021 doi:10.18653/v1/2021.emnlp-main.41
+  after decisions: Wolfe, R., & Caliskan, A. (2021). Low frequency names exhibit bias and overfitting in contextualizing language models. https://doi.org/10.18653/v1/2021.emnlp-main.41
+    audit finding: crossref holds another manifestation of this work (Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing). The citation and the record describe different printings, so the pages, volume and identifier are expected to differ -- neither is wrong. Cite whichever version you actually consulted.
+    audit finding: doiorg holds another manifestation of this work (Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing). The citation and the record describe different printings, so the pages, volume and identifier are expected to differ -- neither is wrong. Cite whichever version you actually consulted.
+    audit finding: openalex holds another manifestation of this work (Conference on Empirical Methods in Natural Language Processing (EMNLP)). The citation and the record describe different printings, so the pages, volume and identifier are expected to differ -- neither is wrong. Cite whichever version you actually consulted.
+    audit finding: unpaywall holds another manifestation of this work (Conference on Empirical Methods in Natural Language Processing (EMNLP)). The citation and the record describe different printings, so the pages, volume and identifier are expected to differ -- neither is wrong. Cite whichever version you actually consulted.
+    audit finding: The journal or venue is absent from the reference; Semantic Scholar supplies "Conference on Empirical Methods in Natural Language Processing", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The pages is absent from the reference; Semantic Scholar supplies "518-532", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: Confirmed by crossref and doiorg and openalex and semanticscholar and unpaywall: title, authors, year, doi all agree. No action needed.
+    container: submitted=-  decision=Conference on Empirical Methods in Natural Language Processing  from=semanticscholar
+    pages: submitted=-  decision=518-532  from=semanticscholar
+    arxiv: submitted=-  suggested=2110.00672  from=semanticscholar
+    url: submitted=-  suggested=https://doi.org/10.18653/v1/2021.emnlp-main.41  from=crossref
+       doiorg says: http://dx.doi.org/10.18653/v1/2021.emnlp-main.41
+    checked against: crossref, doiorg, openalex, semanticscholar, unpaywall
+------------------------------------------------------------------------
+[VERIFIED · REVIEWED] #14
+  submitted: S. Manchanda, P. Shivaswamy. What is in a name? Mitigating name bias in text embedding similarity via anonymization. 2025 doi:10.18653/v1/2025.findings-acl.914
+  after decisions: Manchanda, S., & Shivaswamy, P. (2025). What is in a name? Mitigating name bias in text embedding similarity via anonymization. Association for Computational Linguistics. https://doi.org/10.18653/v1/2025.findings-acl.914
+    audit finding: The journal or venue is absent from the reference; Crossref supplies "Findings of the Association for Computational Linguistics: ACL 2025", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The pages is absent from the reference; Crossref supplies "17759-17781", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: Confirmed by crossref and doiorg and openalex and semanticscholar and unpaywall: title, authors, year, doi all agree. No action needed.
+    container: submitted=-  decision=Findings of the Association for Computational Linguistics: ACL 2025  from=consensus
+       openalex says: Findings of the Association for Computational Linguistics: ACL (Findings of ACL)
+       unpaywall says: Findings of the Association for Computational Linguistics: ACL (Findings of ACL)
+       semanticscholar says: Annual Meeting of the Association for Computational Linguistics
+    pages: submitted=-  decision=17759-17781  from=consensus
+    publisher: submitted=-  suggested=Association for Computational Linguistics  from=crossref
+    url: submitted=-  suggested=https://doi.org/10.18653/v1/2025.findings-acl.914  from=crossref
+       doiorg says: http://dx.doi.org/10.18653/v1/2025.findings-acl.914
+    checked against: crossref, doiorg, openalex, semanticscholar, unpaywall
+------------------------------------------------------------------------
+[VERIFIED · REVIEWED] #15
+  submitted: C. Mgbaja. Tokenization bias: Addressing inequity in name representation in large language models.. 2026
+  after decisions: Mgbaja, C. (2026). Tokenization bias: Addressing inequity in name representation in large language models. https://doi.org/10.13140/rg.2.2.16152.97285
+    audit finding: The DOI is absent from the reference; OpenAlex supplies "10.13140/rg.2.2.16152.97285", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: Confirmed by openalex only: title, authors, year agree, but a single source is not independent corroboration, so confidence is capped at medium.
+    doi: submitted=-  decision=10.13140/rg.2.2.16152.97285  from=openalex
+    url: submitted=-  suggested=https://doi.org/10.13140/rg.2.2.16152.97285  from=openalex
+    checked against: crossref, openalex
+------------------------------------------------------------------------
+[VERIFIED · REVIEWED] #16
+  submitted: K. Wilson, A. Caliskan. Gender, race, and intersectional bias in resume screening via language model retrieval. 2024 doi:10.1609/aies.v7i1.31748
+  after decisions: Wilson, K., & Caliskan, A. (2024). Gender, race, and intersectional bias in resume screening via language model retrieval. Association for the Advancement of Artificial Intelligence (AAAI). https://doi.org/10.1609/aies.v7i1.31748
+    audit finding: The journal or venue is absent from the reference; Crossref supplies "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The volume is absent from the reference; Crossref supplies "7", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: The pages is absent from the reference; Crossref supplies "1578-1590", which has been included. Leave it out if it is not something you meant to cite.
+    audit finding: Confirmed by crossref and doiorg and openalex and semanticscholar and unpaywall: title, authors, year, doi all agree. No action needed.
+    container: submitted=-  decision=Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society  from=consensus
+       semanticscholar says: AAAI/ACM Conference on AI, Ethics, and Society
+    volume: submitted=-  decision=7  from=consensus
+    pages: submitted=-  decision=1578-1590  from=consensus
+    publisher: submitted=-  suggested=Association for the Advancement of Artificial Intelligence (AAAI)  from=crossref
+    arxiv: submitted=-  suggested=2407.20371  from=semanticscholar
+    issn: submitted=-  suggested=3065-8365  from=crossref
+    url: submitted=-  suggested=https://doi.org/10.1609/aies.v7i1.31748  from=crossref
+       doiorg says: http://dx.doi.org/10.1609/aies.v7i1.31748
+    checked against: crossref, doiorg, openalex, semanticscholar, unpaywall
+------------------------------------------------------------------------
+[VERIFIED] #17   rules: R1 R15
+  submitted: L. Wang, N. Yang, X. Huang, B. Jiao, L. Yang, D. Jiang, R. Majumder, F. Wei. Text embeddings by weakly-supervised contrastive pre-training ( ). arXiv. 2022 doi:10.48550/arxiv.2212.03533
+    audit finding: 10.48550/arxiv.2212.03533 is an arXiv DOI, registered with DataCite. Crossref holds no record for it by design, so its absence is expected and is not evidence against this reference.
+    audit finding: This is an arXiv preprint, currently at version 2. Preprints are revised after they are cited and the citation does not say which revision you read, so this is for your information rather than a correction.
+    audit finding: Confirmed by datacite and openalex: title, authors, year, doi all agree. No action needed.
+    publisher: submitted=-  suggested=arXiv  from=datacite
+    arxiv: submitted=2212.03533  suggested=2212.03533  from=manuscript
+    issn: submitted=-  suggested=2331-8422  from=openalex
+    url: submitted=-  suggested=https://arxiv.org/abs/2212.03533  from=datacite
+       openalex says: http://arxiv.org/abs/2212.03533
+    checked against: datacite, openalex
+------------------------------------------------------------------------
+[VERIFIED] #18   rules: R1 R15
+  submitted: K. Wilson, A. Caliskan. Gender, race, and intersectional bias in resume screening via language model retrieval (Version 3; ). arXiv. 2024 doi:10.48550/arxiv.2407.20371
+    audit finding: 10.48550/arxiv.2407.20371 is an arXiv DOI, registered with DataCite. Crossref holds no record for it by design, so its absence is expected and is not evidence against this reference.
+    audit finding: This is an arXiv preprint, currently at version 3. Preprints are revised after they are cited and the citation does not say which revision you read, so this is for your information rather than a correction.
+    audit finding: openalex holds another manifestation of this work (Proceedings of the AAAI/ACM Conference on AI Ethics and Society, 10.1609/aies.v7i1.31748). The citation and the record describe different printings, so the pages, volume and identifier are expected to differ -- neither is wrong. Cite whichever version you actually consulted.
+    audit finding: Confirmed by datacite and openalex: title, authors, year, doi all agree. No action needed.
+    publisher: submitted=-  suggested=arXiv  from=datacite
+    arxiv: submitted=2407.20371  suggested=2407.20371  from=manuscript
+    url: submitted=-  suggested=https://arxiv.org/abs/2407.20371  from=datacite
+    checked against: datacite, openalex
