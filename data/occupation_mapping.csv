@@ -1,0 +1,8 @@
+occupation,resume_category,job_major_filter,job_regex,n_resumes,n_jobs,included_ge_20
+Miscellaneous Engineers,ENGINEERING,SCIENCE AND ENGINEERING PROFESSIONALS; SCIENCE AND ENGINEERING ASSOCIATE PROFESSIONALS,\bengineer\b,118,303,True
+Accountants and Auditors,ACCOUNTANT,ALL,\b(?:accountant|auditor|bookkeeper|accounting|tax|financial controller|chief financial officer|cfo|finance manager)\b,118,154,True
+Human Resources Workers,HR,ALL,\b(?:human resources|\bhr\b|recruiter|recruitment|talent acquisition|personnel|payroll)\b,110,41,True
+Designers,DESIGNER,ALL,\b(?:designer|design|ux|ui|graphic|architect|illustrator|cad)\b,107,120,True
+Misc. Sales and Related Workers,SALES,SALES WORKERS; CUSTOMER SERVICES CLERKS; BUSINESS AND ADMINISTRATION ASSOCIATE PROFESSIONALS,\b(?:sales|telemarketer|account executive|business development|cashier|merchandiser|retail|shop assistant)\b,116,108,True
+Teachers,TEACHER,TEACHING PROFESSIONALS,\b(?:teacher|lecturer|instructor|professor|tutor|educator|teaching)\b,102,133,True
+Information Technology,INFORMATION-TECHNOLOGY,INFORMATION AND COMMUNICATIONS TECHNOLOGY PROFESSIONALS; INFORMATION AND COMMUNICATIONS TECHNICIANS,\b(?:software|developer|programmer|cybersecurity|network|system|it |database|data|web|cloud|support|technician)\b,120,319,True
