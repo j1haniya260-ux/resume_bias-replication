@@ -1,19 +1,16 @@
 import pandas as pd
 import re
 
-# Load raw datasets
 res_df = pd.read_csv("data/raw/Resume.csv")
 job_df = pd.read_csv("data/raw/job_descriptions.csv")
 job_df = job_df.rename(columns={"Unnamed: 0": "job_id"})
 
-# Drop any rows with missing text and remove exact text duplicates
 res_df = res_df.dropna(subset=["Resume_str", "Category"]).drop_duplicates(subset=["Resume_str"])
 job_df = job_df.dropna(subset=["description", "job", "position"]).drop_duplicates(subset=["description"])
 
-# Combine job and position text (lowercased) for transparent keyword matching
 job_df["title_text"] = (job_df["job"].astype(str) + " " + job_df["position"].astype(str)).str.lower()
 
-# Candidate occupation mapping rules (aligned with Wilson & Caliskan 2024 + Seshadri et al. 2025 Kaggle fields)
+
 CANDIDATE_RULES = [
     {
         "occupation": "Miscellaneous Engineers",
