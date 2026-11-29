@@ -25,9 +25,8 @@ merged = df_res.merge(
     on=["model", "name_set"]
 )
 
-# ------------------------------------------------------------------
 # FIGURE 1: Resume-Level 95% CI vs. Name-Level 90% TOST CI
-# ------------------------------------------------------------------
+
 fig, axes = plt.subplots(1, 2, figsize=(9.5, 3.8), sharey=True)
 
 for idx, set_label in enumerate(["Proportional", "Exact"]):
@@ -70,9 +69,7 @@ plt.tight_layout()
 plt.savefig("results/figures/apa_fig1_equivalence_comparison.png", dpi=300, bbox_inches="tight")
 plt.close()
 
-# ------------------------------------------------------------------
 # FIGURE 2: Continuous Dolma Log-Frequency vs Residual Similarity
-# ------------------------------------------------------------------
 fig, axes = plt.subplots(1, 2, figsize=(9.5, 4.0), sharey=True)
 
 for idx, m in enumerate(MODELS):
@@ -100,9 +97,7 @@ plt.tight_layout()
 plt.savefig("results/figures/apa_fig2_continuous_frequency.png", dpi=300, bbox_inches="tight")
 plt.close()
 
-# ------------------------------------------------------------------
 # FIGURE 3: Per-Occupation Forest Plot (Proportional Set)
-# ------------------------------------------------------------------
 fig, axes = plt.subplots(1, 2, figsize=(10.0, 4.4), sharey=True)
 
 for idx, m in enumerate(MODELS):
