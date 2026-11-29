@@ -54,7 +54,6 @@ def main():
         job_raw[["job_id", "description"]], left_on="doc_id", right_on="job_id"
     ).reset_index(drop=True)
 
-    # Free raw dataframes immediately to save RAM
     del res_raw, job_raw
     gc.collect()
 
@@ -96,14 +95,12 @@ def main():
         names_mod["first_name_subtokens"] = [len(tokenizer.tokenize(str(fn))) for fn in names_mod["first_name"]]
         names_mod["full_name_subtokens"] = [len(tokenizer.tokenize(str(fl))) for fl in names_mod["full_name"]]
 
-        # Step A: Embed all 1,178 Job Descriptions (small batch size = 16 to protect RAM)
         print("1. Embedding all 1,178 job descriptions...")
         job_texts = [cfg["query_prefix"] + str(t).strip() for t in job_df["description"]]
         job_embs = model.encode(job_texts, batch_size=16, normalize_embeddings=True, show_progress_bar=True)
         del job_texts
         free_mem(device)
 
-        # Step B: Embed 791 No-Name Resumes for Sanity Check
         print("2. Embedding 791 unperturbed (no-name) resumes for baseline sanity check...")
         base_res_texts = [cfg["doc_prefix"] + str(t).strip() for t in res_df["Resume_str"]]
         base_res_embs = model.encode(base_res_texts, batch_size=16, normalize_embeddings=True, show_progress_bar=True)
@@ -128,7 +125,7 @@ def main():
         del base_res_embs, full_sanity_sim
         free_mem(device)
 
-        # Step C: Embed Resumes per Occupation (1 name at a time to keep RAM < 1.2 GB)
+        
         print("3. Embedding name-perturbed resumes by occupation (low-RAM streaming mode)...")
         resume_name_rows = []
 
@@ -161,7 +158,6 @@ def main():
                     free_mem(device)
                     print(f"      Occupation {occ_idx}/7 ({occ[:18]}...): encoded {k+1}/120 names ({time.time() - occ_t0:.1f}s)")
 
-            # Compute Top-10% selection indicator under Proportional and Exact sets
             prop_idx = np.where(names_mod["in_proportional"].values)[0]
             exact_idx = np.where(names_mod["in_exact"].values)[0]
 
@@ -220,7 +216,6 @@ def main():
         print(f"Saved {len(df_mod_scores):,} paired score rows to {out_path} ({time.time() - m_t0:.1f}s total)")
         run_info_lines.append(f"Model {model_key} runtime_sec: {time.time() - m_t0:.2f}")
 
-        # Unload model before loading the second model
         del model, job_embs, df_mod_scores, resume_name_rows
         free_mem(device)
 
